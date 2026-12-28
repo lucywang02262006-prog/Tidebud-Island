@@ -1,0 +1,18 @@
+config_version=5
+[application]
+config/name="Tidebud"
+config/version="0.5.5"
+config/features=PackedStringArray("4.8","GL Compatibility")
+run/main_scene="res://main.tscn"
+config/icon="res://ink/herbs15.png"
+config/auto_accept_quit=false
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.15,0.56,0.69,1)
+

@@ -1,0 +1,25 @@
+﻿潮芽岛  ·  Tidebud  |  Alpha 试玩版
+
+Windows 64 位
+请先将整个 ZIP 解压到本地文件夹，再双击 Tidebud.exe。
+无需安装 Godot 或 Steam。若使用安装版，直接运行 Tidebud-Setup.exe。
+
+macOS
+解压后把 Tidebud.app 拖入“应用程序”。当前试玩版未经 Apple 公证，系统可能阻止运行。
+
+初次入岛
+1. 选择空存档进入小岛。按 B 打开背包，点击种子，再点空田连续播种。
+2. 点击植株浇水。作物成熟后会一直保留，收割后铲除枯株即可再种。
+3. 从背包的作物页出售收成。在商店补充种子，在建设菜单放置设施。
+4. 在游戏设置的自动化页调整收割、补种、缺种购买等选项。各岛独立保存。
+
+滚轮缩放，按住左键拖动地图，Home 复位。F11 全屏，M 陪伴模式，Esc 返回或暂停。
+请使用游戏内的保存退出。存档留在当前电脑，升级前建议备份。
+Windows    %APPDATA%\Godot\app_userdata\Tidebud
+macOS      ~/Library/Application Support/Godot/app_userdata/Tidebud
+
+Quick start
+Extract the archive first. Run Tidebud.exe on 64-bit Windows or open Tidebud.app on macOS.
+The Mac preview is not notarized. No Godot editor or Steam login is needed.
+Change language in 游戏设置. Pick an empty save slot, press B, choose seeds and click empty beds.
+Click crops to water, harvest or clear them. Press Esc to pause and save before quitting.

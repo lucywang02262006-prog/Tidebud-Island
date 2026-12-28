@@ -1,0 +1,37 @@
+from PIL import Image,ImageDraw
+from pathlib import Path
+def canvas():
+ global im,d
+ im=Image.new('RGBA',(32,32));d=ImageDraw.Draw(im)
+def rect(a,c):d.rectangle(a,'#'+c)
+def roundbox(a,c):d.rounded_rectangle(a,3,'#'+c,'#473943',2)
+def save(n):
+ p=Path('game/art',n+'.png')
+ if not p.exists():im.save(p)
+canvas()
+roundbox((19,11,30,23),'7bcfc6')
+rect((21,14,27,20),'00000000')
+d.polygon([(13,18),(5,11),(1,14),(12,26)],'#64aeae','#473943')
+d.line([(1,14),(6,9)],'#473943',4)
+d.line([(1,13),(5,9)],'#ffd578',2)
+roundbox((11,4,22,15),'65a7ae')
+rect((14,7,19,13),'00000000')
+roundbox((9,12,24,27),'499a99')
+rect((11,14,22,23),'71c7bf')
+rect((12,15,13,21),'c0f4d5')
+rect((9,12,24,13),'473943')
+rect((10,14,23,15),'ffe189')
+rect((17,18,18,22),'fff4bd')
+rect((15,20,20,21),'fff4bd')
+save('can')
+canvas()
+roundbox((11,2,20,10),'e09c55')
+roundbox((5,6,26,29),'c47a47')
+roundbox((3,13,28,21),'d99856')
+roundbox((5,6,26,17),'f4bb68')
+rect((8,8,23,9),'ffe5a1')
+roundbox((9,19,22,27),'f4bb68')
+rect((13,13,18,19),'53393b')
+rect((14,14,17,17),'ffe183')
+save('bag')
+
